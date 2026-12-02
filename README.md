@@ -15,6 +15,7 @@
 | 02 | [Карта ролей IT-команды](./homework/02-role-map/) | Карточки ролей QA, Analyst и Designer |
 | 02.12.26 | [Практическая работа 2.12.26](./homework/02-practical-work-kanban/) | Kanban-доска, декомпозиция задач и Definition of Done |
 | 03 | [Git — контроль версий](./homework/03-git-version-control/) | Конспект презентации и личный вывод о Git, коммитах, ветках и GitHub |
+| 04 | [Блок 1. Регистрация, установка Git и первые коммиты](./homework/04-git-installation-first-commits/) | Письменное ознакомление с GitHub, настройкой Git, репозиторием и коммитами |
 
 ## Структура проекта
 
@@ -35,10 +36,15 @@ lab-git-branches/
     │   ├── README.md
     │   ├── answer.md
     │   └── task-instruction.md
-    └── 03-git-version-control/
+    ├── 03-git-version-control/
+    │   ├── README.md
+    │   ├── answer.md
+    │   └── material.md
+    └── 04-git-installation-first-commits/
         ├── README.md
         ├── answer.md
-        └── material.md
+        ├── task-instruction.md
+        └── ПР_Блок 1.pdf
 ```
 
 ## Как пользоваться репозиторием
