@@ -14,6 +14,7 @@
 | 01 | [Профессия разработчика и устройство IT-команды](./homework/01-it-team-roles/) | Анализ командного взаимодействия на примере Knight Capital |
 | 02 | [Карта ролей IT-команды](./homework/02-role-map/) | Карточки ролей QA, Analyst и Designer |
 | 02.12.26 | [Практическая работа 2.12.26](./homework/02-practical-work-kanban/) | Kanban-доска, декомпозиция задач и Definition of Done |
+| 03 | [Git — контроль версий](./homework/03-git-version-control/) | Конспект презентации и личный вывод о Git, коммитах, ветках и GitHub |
 
 ## Структура проекта
 
@@ -30,10 +31,14 @@ lab-git-branches/
     │   ├── answer.md
     │   ├── image 488.pdf
     │   └── Пошаговый шаблон карты ролей.pdf
-    └── 02-practical-work-kanban/
+    ├── 02-practical-work-kanban/
+    │   ├── README.md
+    │   ├── answer.md
+    │   └── task-instruction.md
+    └── 03-git-version-control/
         ├── README.md
         ├── answer.md
-        └── task-instruction.md
+        └── material.md
 ```
 
 ## Как пользоваться репозиторием
