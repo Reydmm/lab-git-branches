@@ -51,11 +51,15 @@ lab-git-branches/
     │   ├── hello.txt
     │   ├── notes.txt
     │   └── todo.txt
-    └── 06-git-folders-commits-push-readme/
+    ├── 06-git-folders-commits-push-readme/
+    │   ├── README.md
+    │   ├── answer.md
+    │   ├── task-instruction.md
+    │   └── verification.md
+    └── 07-practical-work-01-kanban/
         ├── README.md
         ├── answer.md
-        ├── task-instruction.md
-        └── verification.md
+        └── task-instruction.md
 ```
 
 ## Как пользоваться репозиторием
