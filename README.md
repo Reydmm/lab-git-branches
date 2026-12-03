@@ -16,6 +16,7 @@
 | 02.12.26 | [Практическая работа 2.12.26](./homework/02-practical-work-kanban/) | Kanban-доска, декомпозиция задач и Definition of Done |
 | 03 | [Git — контроль версий](./homework/03-git-version-control/) | Конспект презентации и личный вывод о Git, коммитах, ветках и GitHub |
 | 04 | [Блок 1. Регистрация, установка Git и первые коммиты](./homework/04-git-installation-first-commits/) | Письменное ознакомление с GitHub, настройкой Git, репозиторием и коммитами |
+| 05 | [Блок 2. Markdown, .gitignore и отмена изменений](./homework/05-markdown-gitignore-restore/) | README.md, правила игнорирования файлов и изучение отмены изменений в Git |
 
 ## Структура проекта
 
@@ -40,11 +41,20 @@ lab-git-branches/
     │   ├── README.md
     │   ├── answer.md
     │   └── material.md
-    └── 04-git-installation-first-commits/
+    ├── 04-git-installation-first-commits/
+    │   ├── README.md
+    │   ├── answer.md
+    │   ├── task-instruction.md
+    │   └── ПР_Блок 1.pdf
+    └── 05-markdown-gitignore-restore/
         ├── README.md
+        ├── .gitignore
         ├── answer.md
         ├── task-instruction.md
-        └── ПР_Блок 1.pdf
+        ├── hello.txt
+        ├── notes.txt
+        ├── todo.txt
+        └── ПР_Блок 2.pdf
 ```
 
 ## Как пользоваться репозиторием
