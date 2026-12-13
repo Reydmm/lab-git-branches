@@ -1,6 +1,6 @@
 # Учебный репозиторий — Git и практические задания
 
-Репозиторий для выполнения учебных работ и практики работы с Git и GitHub.
+Репозиторий с учебными работами и практикой Git/GitHub. Для каждой работы предусмотрена отдельная папка с описанием, материалами и результатом выполнения.
 
 **Автор:** Алексеев Вячеслав Константинович  
 **Группа:** 26РПО3
@@ -9,65 +9,48 @@
 
 ## Учебные работы
 
-| № / дата | Раздел | Содержание |
-|---|---|---|
+| № | Работа | Что внутри |
+|---:|---|---|
 | 01 | [Профессия разработчика и устройство IT-команды](./homework/01-it-team-roles/) | Анализ командного взаимодействия на примере Knight Capital |
 | 02 | [Карта ролей IT-команды](./homework/02-role-map/) | Карточки ролей QA, Analyst и Designer |
-| 07 | [Задание №7 — Практическая работа №1](./homework/07-practical-work-01-kanban/) | Kanban-доска, декомпозиция задач, WIP-лимиты и Definition of Done |
-| 03 | [Git — контроль версий](./homework/03-git-version-control/) | Конспект презентации и личный вывод о Git, коммитах, ветках и GitHub |
-| 04 | [Блок 1. Регистрация, установка Git и первые коммиты](./homework/04-git-installation-first-commits/) | Письменное ознакомление с GitHub, настройкой Git, репозиторием и коммитами |
-| 05 | [Блок 2. Markdown, .gitignore и отмена изменений](./homework/05-markdown-gitignore-restore/) | README.md, правила игнорирования файлов и команды отмены изменений |
-| 06 | [Git: папки, коммиты, push и README.md](./homework/06-git-folders-commits-push-readme/) | Два независимых проекта на GitHub, история коммитов и Markdown-документация |
+| 03 | [Git — контроль версий](./homework/03-git-version-control/) | Конспект и выводы о Git, коммитах, ветках и GitHub |
+| 04 | [Регистрация, установка Git и первые коммиты](./homework/04-git-installation-first-commits/) | Настройка GitHub, Git и работа с коммитами |
+| 05 | [Markdown, .gitignore и отмена изменений](./homework/05-markdown-gitignore-restore/) | README.md, правила игнорирования и команды отмены изменений |
+| 06 | [Git: папки, коммиты, push и README.md](./homework/06-git-folders-commits-push-readme/) | Работа с проектами, историей коммитов и документацией |
+| 07 | [Практическая работа № 1 — Kanban](./homework/07-practical-work-01-kanban/) | Kanban-доска, декомпозиция задач, WIP-лимиты и Definition of Done |
+| 08 | [ИИ-инструменты: бесплатные и платные возможности](./homework/08-ai-tools/) | Сравнение ChatGPT, Gemini, Claude и Copilot |
 
-## Структура проекта
+---
+
+## Структура репозитория
 
 ```text
 lab-git-branches/
 ├── README.md
 └── homework/
     ├── 01-it-team-roles/
-    │   ├── README.md
-    │   ├── answer.md
-    │   └── исходные материалы (DOCX, PDF)
     ├── 02-role-map/
-    │   ├── README.md
-    │   ├── answer.md
-    │   ├── image 488.pdf
-    │   └── Пошаговый шаблон карты ролей.pdf
     ├── 03-git-version-control/
-    │   ├── README.md
-    │   ├── answer.md
-    │   └── material.md
     ├── 04-git-installation-first-commits/
-    │   ├── README.md
-    │   ├── answer.md
-    │   ├── task-instruction.md
-    │   └── ПР_Блок 1.pdf
     ├── 05-markdown-gitignore-restore/
-    │   ├── README.md
-    │   ├── .gitignore
-    │   ├── answer.md
-    │   ├── task-instruction.md
-    │   ├── hello.txt
-    │   ├── notes.txt
-    │   └── todo.txt
     ├── 06-git-folders-commits-push-readme/
-    │   ├── README.md
-    │   ├── answer.md
-    │   ├── task-instruction.md
-    │   └── verification.md
-    └── 07-practical-work-01-kanban/
+    ├── 07-practical-work-01-kanban/
+    └── 08-ai-tools/
         ├── README.md
+        ├── task-instruction.md
         ├── answer.md
-        └── task-instruction.md
+        └── attachments/
 ```
+
+Внутри папок находятся материалы соответствующих заданий. Формат Markdown позволяет просматривать ответы прямо на GitHub.
 
 ## Как пользоваться репозиторием
 
-- Выберите нужную работу в таблице выше.
-- Исходные материалы и выполненные задания находятся в папках соответствующих работ.
-- Файлы Markdown содержат навигацию и текстовые версии для быстрого просмотра на GitHub.
+1. Выберите работу в таблице.
+2. Откройте README соответствующей папки.
+3. Перейдите к инструкции, ответу или дополнительным материалам.
+4. Источники и вложения проверяйте по ссылкам внутри конкретной работы.
 
-## Практика Git
+---
 
-В репозитории также сохраняются учебные изменения, связанные с ветками, коммитами и Pull Request.
+*Репозиторий используется для хранения и документирования учебных заданий.*
