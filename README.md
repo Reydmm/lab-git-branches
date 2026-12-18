@@ -36,11 +36,17 @@ lab-git-branches/
     ├── 05-markdown-gitignore-restore/
     ├── 06-git-folders-commits-push-readme/
     ├── 07-practical-work-01-kanban/
-    └── 08-ai-tools/
+    ├── 08-ai-tools/
+    │   ├── README.md
+    │   ├── task-instruction.md
+    │   ├── answer.md
+    │   └── attachments/
+    └── 09-ai-prompt-engineering/
         ├── README.md
         ├── task-instruction.md
         ├── answer.md
-        └── attachments/
+        ├── ПР2.pdf
+        └── ПР2_ИИ-инструменты_вариант_1_Алексеев_Вячеслав.docx
 ```
 
 Внутри папок находятся материалы соответствующих заданий. Формат Markdown позволяет просматривать ответы прямо на GitHub.
