@@ -19,6 +19,7 @@
 | 06 | [Git: папки, коммиты, push и README.md](./homework/06-git-folders-commits-push-readme/) | Работа с проектами, историей коммитов и документацией |
 | 07 | [Практическая работа № 1 — Kanban](./homework/07-practical-work-01-kanban/) | Kanban-доска, декомпозиция задач, WIP-лимиты и Definition of Done |
 | 08 | [ИИ-инструменты: бесплатные и платные возможности](./homework/08-ai-tools/) | Сравнение ChatGPT, Gemini, Claude и Copilot |
+| 09 | [ИИ-инструменты: промпт-инжиниринг](./homework/09-ai-prompt-engineering/) | Пять заданий: промпты, проверка фактов, безопасность и выбор ИИ-инструментов |
 
 ---
 
